@@ -1,4 +1,4 @@
-·      Se acordó respetar la hora acordada para las reuniones. los daily mettings, para este grupo realizaran los días lunes a las 7 pm y los miércoles también a las 7pm. El medio de encuentro es Teams o Google Meets en segunda instancia.
+* Se acordó respetar la hora acordada para las reuniones. los daily mettings, para este grupo realizaran los días lunes a las 7 pm y los miércoles también a las 7pm. El medio de encuentro es Teams o Google Meets en segunda instancia.
 
 * El daily no tiene por qué durar más de 15 minutos. Por eso la puntualidad es uno de los compromisos.
 
