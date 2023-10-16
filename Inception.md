@@ -1,7 +1,7 @@
 |Historia             | Puntos                        | Tareas |
 |---------------------|-------------------------------|-------------------------------|
-|Historia 1| 3 |  |
-|Historia 2| 3 |  |
+|Historia 1| 3 | [Diseño vista](https://github.com/andesleodiego24/vinilos-mobile/issues/15), [Conectar API](https://github.com/andesleodiego24/vinilos-mobile/issues/16), [Crear componente búsqueda](https://github.com/andesleodiego24/vinilos-mobile/issues/17), [Crear layout lista](https://github.com/andesleodiego24/vinilos-mobile/issues/18) |
+|Historia 2| 3 | [Diseño vista](https://github.com/andesleodiego24/vinilos-mobile/issues/19), [Conectar API](https://github.com/andesleodiego24/vinilos-mobile/issues/20), [Crear detalle layout](https://github.com/andesleodiego24/vinilos-mobile/issues/21) |
 |Historia 3 |3    | [Crear detail layout](https://github.com/andesleodiego24/vinilos-mobile/issues/2), [Consultar artistas](https://github.com/andesleodiego24/vinilos-mobile/issues/3), [Crear componente de busqueda](https://github.com/andesleodiego24/vinilos-mobile/issues/6) |
 |Historia 4 |2    | [Obtener artista por ID](https://github.com/andesleodiego24/vinilos-mobile/issues/4), [Crear detail layout](https://github.com/andesleodiego24/vinilos-mobile/issues/2)|
 |Historia 5 |3    | [Obtener lista de coleccionistas](https://github.com/andesleodiego24/vinilos-mobile/issues/2),[Crear detail layout](https://github.com/andesleodiego24/vinilos-mobile/issues/2)|
