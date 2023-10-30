@@ -11,4 +11,6 @@
 ### Documentacion
 * [Figma](https://www.figma.com/file/GOeTqTABwuqAT7UIBKJXLV/Vinilos?type=design&node-id=0-1&mode=design)
 * [Tablero](https://github.com/users/andesleodiego24/projects/1)
+* [Diseño Arquitectónico]()
+* [Estretagia de Pruebas]()
 -----------
