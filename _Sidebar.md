@@ -13,6 +13,6 @@
 * [Figma](https://www.figma.com/file/GOeTqTABwuqAT7UIBKJXLV/Vinilos?type=design&node-id=0-1&mode=design)
 * [Tablero](https://github.com/users/andesleodiego24/projects/1)
 * [Diseño Arquitectónico](https://github.com/andesleodiego24/vinilos-mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico)
-* [Estrategia de Pruebas](https://github.com/andes)
+* [estrategia pruebas](https://github.com/andesleodiego24/vinilos-mobile/files/13261524/estrategia.pruebas.pdf)
 * [Retrospectiva](https://uniandes-my.sharepoint.com/personal/a_avilar2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Favilar2%5Funiandes%5Fedu%5Fco%2FDocuments%2FretrospectivaSemana3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 -----------
