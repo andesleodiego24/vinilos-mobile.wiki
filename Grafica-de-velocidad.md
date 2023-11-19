@@ -1,1 +1,1 @@
-![image](https://github.com/andesleodiego24/vinilos-mobile/assets/124963914/af2ac50b-b4ef-4abc-b1fb-50c8e31fd285)
+<img width="1270" alt="image" src="https://github.com/andesleodiego24/vinilos-mobile/assets/124963914/38d9be2a-3ea5-4baf-bb1f-d8045602dfeb">
