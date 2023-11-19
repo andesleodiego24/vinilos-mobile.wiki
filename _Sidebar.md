@@ -10,6 +10,8 @@
 * [Reunion 2](https://uniandes-my.sharepoint.com/:v:/g/personal/a_avilar2_uniandes_edu_co/EQ_lsMCZsd5OrAny9S_x8P0B0TbpP0g-lvYkU7bdloEjIw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=8bd3PI)
 * [Reunión 3](https://github.com/andesleodiego24/vinilos-mobile/files/13261693/Reunion.de.equipo.Semana.3.pdf)
 * [Reunion 4](https://uniandes-my.sharepoint.com/:w:/g/personal/a_avilar2_uniandes_edu_co/EccJOmZy_MpHm6m74oYz4TUBVmrcy6FImRzsutXFXqw_Tg?e=ukF6OP)
+* [Reunion 5](https://uniandes-my.sharepoint.com/:w:/r/personal/dl_bustamante_uniandes_edu_co/Documents/Desarrollo%20Movil/Acta%20de%20reunion%20semana%205.docx?d=w46e83a5ee43d4bec97863bc17d395be3&csf=1&web=1&e=4PlfkR)
+* [Reunion 6](https://uniandes-my.sharepoint.com/:w:/r/personal/dl_bustamante_uniandes_edu_co/Documents/Desarrollo%20Movil/Acta%20de%20reunion%20semana%206.docx?d=wf1949e17ffb842a6a1bec3c45548055e&csf=1&web=1&e=dhqVOm)
 ### Documentacion
 * [Figma](https://www.figma.com/file/GOeTqTABwuqAT7UIBKJXLV/Vinilos?type=design&node-id=0-1&mode=design)
 * [Tablero](https://github.com/users/andesleodiego24/projects/1)
