@@ -1,8 +1,8 @@
 ### [Home](Home)
 ### Secciones
 * [Inception](Inception)
-* [Sprint 1](Sprint-1)
-* [Sprint 2](Sprint-2)
+* [Sprint 1 y reflexion](Sprint-1)
+* [Sprint 2 y reflexion](Sprint-2)
 * [Sprint 3](Sprint-3)
 ### Reuniones
 * [Reglas](Reglas)
