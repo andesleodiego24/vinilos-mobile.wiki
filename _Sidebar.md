@@ -21,4 +21,5 @@
 * [Retrospectiva Sprint 1](https://metroretro.io/BOC0LAN23Q80)
 * [Velocidad del equipo](https://github.com/andesleodiego24/vinilos-mobile/wiki/Grafica-de-velocidad)
 * [Reporte de perfilamiento](https://github.com/andesleodiego24/vinilos-mobile/wiki/Reporte-de-perfilamiento)
+* [Micro optimizaciones](https://github.com/andesleodiego24/vinilos-mobile/wiki/Micro-optimizaciones)
 -----------
