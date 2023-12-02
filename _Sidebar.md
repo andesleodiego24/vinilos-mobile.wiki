@@ -21,6 +21,7 @@
 * [Estrategia pruebas](https://github.com/andesleodiego24/vinilos-mobile/files/13261524/estrategia.pruebas.pdf)
 * [Retrospectiva Inception](https://uniandes-my.sharepoint.com/personal/a_avilar2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Favilar2%5Funiandes%5Fedu%5Fco%2FDocuments%2FretrospectivaSemana3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 * [Retrospectiva Sprint 1](https://metroretro.io/BOC0LAN23Q80)
+* [Retrospectiva Sprint 2](https://metroretro.io/BO984MT8PRSR)
 * [Velocidad del equipo](https://github.com/andesleodiego24/vinilos-mobile/wiki/Grafica-de-velocidad)
 * [Reporte de perfilamiento](https://github.com/andesleodiego24/vinilos-mobile/wiki/Reporte-de-perfilamiento)
 * [Micro optimizaciones](https://github.com/andesleodiego24/vinilos-mobile/wiki/Micro-optimizaciones)
