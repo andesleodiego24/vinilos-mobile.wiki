@@ -26,4 +26,5 @@
 * [Velocidad del equipo](https://github.com/andesleodiego24/vinilos-mobile/wiki/Grafica-de-velocidad)
 * [Reporte de perfilamiento](https://github.com/andesleodiego24/vinilos-mobile/wiki/Reporte-de-perfilamiento)
 * [Micro optimizaciones](https://github.com/andesleodiego24/vinilos-mobile/wiki/Micro-optimizaciones)
+* [Consumo de memoria y accesibilidad](https://github.com/andesleodiego24/vinilos-mobile/wiki/Consumo-de-Memoria-y-Accesibilidad)
 -----------
