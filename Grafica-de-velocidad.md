@@ -3,5 +3,4 @@
 
 ## Sprint 3
 
-![image](https://github.com/andesleodiego24/vinilos-mobile/assets/124963914/122a4993-f15a-4f2e-9a5f-253acbe0034f)
-
+![image](https://github.com/andesleodiego24/vinilos-mobile/assets/124963914/449c2973-bafc-4c68-9d80-28f259c79f33)
