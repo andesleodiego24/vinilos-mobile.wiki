@@ -3,7 +3,7 @@
 * [Inception](Inception)
 * [Sprint 1 y reflexion](Sprint-1)
 * [Sprint 2 y reflexion](Sprint-2)
-* [Sprint 3](Sprint-3)
+* [Sprint 3 y reflexion](Sprint-3)
 ### Reuniones
 * [Reglas](Reglas)
 * [Reunion 1](https://uniandes-my.sharepoint.com/:v:/g/personal/a_avilar2_uniandes_edu_co/ET3rgUsIHElJqPVYSb3YTooBsawTIKqybqFLaCrbz-2anQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=fIdQei)
